@@ -13,3 +13,16 @@ jobs:
           echo "Runner Name: $RUNNER_NAME"
           echo "Runner OS: $RUNNER_OS"
           echo "Runner Architecture: $RUNNER_ARCH"
+
+
+  windows-runner:
+    runs-on: windows-latest
+
+    steps:
+      - name: Print Runner Details
+        shell: bash
+        run: |
+          echo "Workflow is executing on a GitHub-hosted runner."
+          echo "Runner Name: $RUNNER_NAME"
+          echo "Runner OS: $RUNNER_OS"
+          echo "Runner Architecture: $RUNNER_ARCH"        
