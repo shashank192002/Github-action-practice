@@ -1,0 +1,16 @@
+name: "02 - Understanding Contexts"
+
+on:
+  - push 
+  - pull_request
+  - workflow_dispatch
+  - schedule:
+      - cron: '*/7 * * * *' #Runs every 7 minutes
+
+jobs:
+  event-info-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Trigger Event
+        run: echo "My trigger is ${{ github.event_name }} event"
