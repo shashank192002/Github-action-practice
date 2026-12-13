@@ -1,11 +1,11 @@
 name: "02 - Understanding Contexts"
 
 on:
-  - push 
-  - pull_request
-  - workflow_dispatch
-  - schedule:
-      - cron: '*/7 * * * *' #Runs every 7 minutes
+   push 
+   pull_request
+   workflow_dispatch
+   schedule:
+     - cron: '*/7 * * * *' #Runs every 7 minutes
 
 jobs:
   event-info-job:
