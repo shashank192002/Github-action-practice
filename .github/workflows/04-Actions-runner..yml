@@ -22,3 +22,4 @@ jobs:
           echo "Workflow triggered succesfully"
           echo "Event type: $GITHUB_EVENT_NAME"
           echo "branch: $GITHUB_REF_NAME"
+          echo "Owner: $GITHUB_REPOSITORY_OWNER"
