@@ -3,7 +3,7 @@ name: 01-Production workflow
 on:
   push:
     branches:
-      - "feature/*"
+      - "feature/**"
       - "develop"
 
     paths:
