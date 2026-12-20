@@ -11,6 +11,16 @@ on:
     - "docker/**"
     - ".github/workflows/**"
 
+  pull_request:
+    branches:
+      - "feature/**"
+      - "develop"
+
+    types:
+      - opened
+      - synchronize
+      - reopened
+
 
 jobs:
   validation-job:
