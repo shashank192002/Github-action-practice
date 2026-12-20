@@ -1,0 +1,23 @@
+name: 01-Production workflow
+
+on:
+  push:
+    branches:
+      - main
+
+  paths:
+    - "app/**"
+    - "docker/**"
+    - ".github/workflows/**"
+
+
+jobs:
+  validation-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print workflow context 
+        run: |
+          echo "Workflow triggered succesfully"
+          echo "Event type: $GITHUB_EVENT_NAME"
+          echo "branch: $GITHUB_REF_NAME"
